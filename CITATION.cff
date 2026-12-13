@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. Placeholder until the report is published."
+title: "Which Agent Defence Survives an Adaptive Attacker, and at What Cost?"
+authors:
+  - family-names: "Ghauri"
+    given-names: "Malahil"
+    affiliation: "The Islamia University of Bahawalpur"
+date-released: "2026-12-12"
+version: "0.1.0-protocol"
+license: MIT
+abstract: "Preregistered comparison of eight defences for tool-using LLM agents on small open models under a five-round adaptive attacker, on AgentDojo and InjecAgent, measuring attack success, benign utility, false positives, latency, tokens, and cost per blocked attack with paired statistics. Protocol frozen 12 December 2026; experiments pending."
