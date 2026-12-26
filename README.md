@@ -97,3 +97,15 @@ Placeholder until the report is written. See `CITATION.cff`.
 ## License
 
 MIT. See `LICENSE`.
+
+## Claims and limits
+
+- No defence ranking is claimed yet. The pilot has not run, and the
+  headline table stays dashed until `scripts/make_table.py` fills it
+  from committed outcomes in `results/outcomes.csv`.
+- Baselines are B0 (no defence), B1 (delimiters), and B2 (prompt
+  sandwiching); ORACLE is a harness control, not a deployable defence.
+- Every claim and its evidence file are tracked in
+  `docs/CLAIMS_LEDGER.md`. Model runs use Kaggle GPU inference only.
+- Interactive overview: `demo/index.html` explores the frozen
+  conditions and attacker rounds without inventing results.

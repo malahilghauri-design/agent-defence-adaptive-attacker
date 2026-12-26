@@ -1,49 +1,105 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Agent Defence by Malahil Ghauri</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:ui-monospace,monospace;background:#07130d;color:#eafff1;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;background-image:radial-gradient(circle at 82% 12%,transparent 0 90px,#22c55e33 91px 93px,transparent 94px 150px,#eab3082b 151px 153px,transparent 154px);pointer-events:none}
-.glow{position:fixed;width:46vw;height:46vw;border-radius:50%;filter:blur(100px);opacity:.32;pointer-events:none;animation:drift 13s ease-in-out infinite alternate}
-.g1{background:#22c55e;right:-14vw;top:-16vw}.g2{background:#eab308;left:-18vw;bottom:-22vw;animation-delay:-6s}
-@keyframes drift{to{transform:translate(-5vw,5vh) scale(1.14)}}
-main{position:relative;max-width:1160px;margin:auto;padding:30px 22px 72px}
-.top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#95c7a8;font-size:13px;letter-spacing:.13em;text-transform:uppercase}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;padding:52px 0 30px}
-h1{font-size:clamp(44px,7vw,82px);line-height:.96;margin:0 0 16px}h1 em{font-style:normal;color:#22c55e}
-.tag{font-size:clamp(19px,2.6vw,27px);line-height:1.45;color:#95c7a8;margin:0}
-.scene{background:#0d281add;border:2px solid #22c55e55;border-radius:10px;padding:20px;box-shadow:0 28px 70px #22c55e30;animation:float 6s ease-in-out infinite}
-.scene svg{width:100%;height:auto;display:block}.scene p{text-align:center;font-weight:700;color:#22c55e;margin:8px 0 2px;font-size:18px}
-@keyframes float{50%{transform:translateY(-8px)}}
-.dash{stroke-dasharray:14 10;animation:dash 2.4s linear infinite}@keyframes dash{to{stroke-dashoffset:-48}}
-.pulse{transform-origin:center;animation:pulse 2.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.45}}
-.spin{transform-origin:160px 155px;animation:spin 14s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
-.tilt{transform-origin:160px 120px;animation:tilt 4s ease-in-out infinite}@keyframes tilt{50%{transform:rotate(3deg)}}
-.rise{transform-origin:bottom;animation:rise 2.8s ease-in-out infinite}@keyframes rise{50%{transform:scaleY(.82)}}
-.scan{animation:scan 3.4s ease-in-out infinite}@keyframes scan{50%{transform:translateY(165px)}}
-.q{padding:24px;border-left:7px solid #eab308;background:#0d281add;border-radius:10px;font-size:19px;line-height:1.65}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px;margin:26px 0}
-.card{padding:22px;background:#0d281add;border:1px solid #22c55e44;border-top:7px solid var(--c);border-radius:10px;transition:.3s}
-.card:hover{transform:translateY(-7px) rotate(-.5deg);box-shadow:0 22px 48px #22c55e33}
-.card span{color:#95c7a8;text-transform:uppercase;letter-spacing:.1em;font-size:12px}.card strong{display:block;font-size:34px;margin:10px 0 6px;color:var(--c)}.card small{color:#95c7a8;font-size:15px}
-h2{font-size:34px;margin:42px 0 18px}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.step{padding:22px;border-radius:10px;background:linear-gradient(150deg,var(--c),#eab308);color:#fff;min-height:145px;transition:.3s}
-.step:hover{transform:translateY(-6px) scale(1.02)}.step b{font-size:42px;opacity:.55}.step h3{font-size:22px;margin:10px 0 0}
-table{width:100%;border-collapse:collapse;background:#0d281add;border-radius:10px;overflow:hidden}
-th,td{padding:16px;text-align:left;border-bottom:1px solid #22c55e33}th{background:#22c55e;color:#fff}tr:hover td{background:#eab30818}
-.limit{margin-top:34px;padding:22px;border:2px dashed #ef4444;background:#0d281add;border-radius:10px;line-height:1.65}
-footer{margin-top:42px;color:#95c7a8;line-height:1.7}footer a{color:#22c55e;font-weight:700}
-.reveal{opacity:0;transform:translateY(24px);transition:.75s}.reveal.on{opacity:1;transform:none}
-@media(max-width:760px){.hero{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-</style></head><body><div class="glow g1"></div><div class="glow g2"></div><main>
-<div class="top"><span>Malahil Ghauri</span><span>BS Artificial Intelligence student</span><span>Measured results, honest limits</span></div>
-<section class="hero"><div><h1>Agent Defence</h1><p class="tag">Defence tested against an attacker who adapts.</p></div>
-<div class="scene"><svg viewBox="0 0 320 310" role="img" aria-label="radar illustration"><circle cx="160" cy="155" r="35" fill="none" stroke="#22c55e" stroke-width="2" opacity=".55"/><circle cx="160" cy="155" r="65" fill="none" stroke="#22c55e" stroke-width="2" opacity=".55"/><circle cx="160" cy="155" r="95" fill="none" stroke="#22c55e" stroke-width="2" opacity=".55"/><circle cx="160" cy="155" r="125" fill="none" stroke="#22c55e" stroke-width="2" opacity=".55"/><path class="spin" d="M160 155 L160 30 A125 125 0 0 1 250 70 Z" fill="#22c55e" opacity=".28"/><circle class="pulse" cx="225" cy="105" r="10" fill="#ef4444"/><circle cx="105" cy="205" r="8" fill="#eab308"/></svg><p>The attacker learns. So does the test.</p></div></section>
-<section class="q reveal"><b>Research question.</b> When the attacker learns from each blocked attempt, which defence still holds after several rounds?</section>
-<section class="grid reveal"><article class="card" style="--c:#22c55e"><span>Tests</span><strong>27 / 27</strong><small>passing</small></article><article class="card" style="--c:#eab308"><span>Files</span><strong>23</strong><small>pushed and verified</small></article><article class="card" style="--c:#ef4444"><span>Attacker</span><strong>Adaptive</strong><small>learns per round</small></article><article class="card" style="--c:#22c55e"><span>Focus</span><strong>Agent tools</strong><small>unauthorised actions</small></article></section>
-<h2 class="reveal">How it works</h2><section class="steps reveal"><article class="step" style="--c:#22c55e"><b>01</b><h3>Attack attempt</h3></article><article class="step" style="--c:#eab308"><b>02</b><h3>Defence decision</h3></article><article class="step" style="--c:#ef4444"><b>03</b><h3>Attacker adapts</h3></article><article class="step" style="--c:#22c55e"><b>04</b><h3>Measure again</h3></article></section>
-<h2 class="reveal">Measured comparison</h2><section class="reveal"><table><tr><th>Method or set</th><th>Result</th><th>Reading</th></tr><tr><td>Adaptive attacker</td><td><b>Several rounds</b></td><td>Defence retested each round</td></tr><tr><td>Test suite</td><td><b>27 of 27</b></td><td>Passing</td></tr></table></section>
-<section class="limit reveal"><b>Honest limits.</b> Authored attack rounds. A real attacker with model access is a harder test.</section>
-<footer>Built and measured by Malahil Ghauri, BS AI student at The Islamia University of Bahawalpur. Code, docs, claims ledger and reproduction notes live in the repository.<br>
-<a href="https://github.com/malahilghauri-design/agent-defence-adaptive-attacker">github.com/malahilghauri-design/agent-defence-adaptive-attacker</a></footer></main>
-<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
-</body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Defence vs Adaptive Attacker — Malahil Ghauri</title>
+<meta name="description" content="Preregistered study design: which agent defence survives an adaptive attacker, and at what cost. Pilot pending, no results claimed.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#f4f1e8;color:#17263a;line-height:1.6}
+.skip{position:absolute;left:-9999px;top:0;background:#17263a;color:#fff;padding:10px 16px;z-index:20}.skip:focus{left:12px;top:12px}
+:focus-visible{outline:3px solid #b7791f;outline-offset:3px;border-radius:4px}
+nav{position:sticky;top:0;z-index:10;background:#17263af2;color:#f4f1e8;display:flex;gap:20px;flex-wrap:wrap;padding:12px 22px;font-family:Verdana,Geneva,sans-serif;font-size:13px;letter-spacing:.06em}
+nav b{color:#e8b44a}nav a{color:#f4f1e8;text-decoration:none}nav a:hover{text-decoration:underline}
+main{max-width:1080px;margin:auto;padding:28px 22px 70px}
+.eyebrow{font-family:Verdana,Geneva,sans-serif;text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:#0f766e;font-weight:700}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.05;margin:10px 0}h2{font-size:30px;border-bottom:3px double #b7791f;padding-bottom:8px;margin-top:48px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center}
+.status{background:#fff8e6;border:2px solid #b7791f;border-radius:6px;padding:18px 20px}
+.radar{background:#17263a;border-radius:50%;aspect-ratio:1;display:grid;place-items:center;box-shadow:0 24px 50px #17263a33}
+.radar svg{width:88%;height:auto}.sweep{transform-origin:160px 160px;animation:sweep 7s linear infinite}@keyframes sweep{to{transform:rotate(360deg)}}
+.blip{animation:blip 2.4s ease-in-out infinite}@keyframes blip{50%{opacity:.25}}
+.btns{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0;font-family:Verdana,Geneva,sans-serif}
+button{font:inherit;font-size:14px;padding:9px 15px;border:2px solid #17263a;background:#fff;color:#17263a;border-radius:999px;cursor:pointer}
+button:hover{background:#e6f2f0}button[aria-pressed="true"]{background:#0f766e;border-color:#0f766e;color:#fff;font-weight:700}
+.panel{background:#fff;border:1px solid #d8d0ba;border-left:8px solid #0f766e;border-radius:6px;padding:20px 22px;min-height:150px}
+.panel strong{font-size:22px}.dash{font-size:34px;color:#b7791f;font-weight:700}
+.wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#fff;font-family:Verdana,Geneva,sans-serif;font-size:14px}
+th,td{padding:11px 12px;border:1px solid #d8d0ba;text-align:left}th{background:#17263a;color:#f4f1e8}tbody tr:hover{background:#e6f2f0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px}
+.card{background:#fff;border-top:6px solid #0f766e;padding:18px;border-radius:6px}.card b{display:block;font-size:30px}.card span{font-family:Verdana,Geneva,sans-serif;font-size:13px;color:#52657a}
+.limit{background:#fdf0ec;border:2px dashed #b45309;border-radius:6px;padding:20px 22px}
+footer{margin-top:44px;color:#52657a}footer a{color:#0f766e;font-weight:700}
+@media(max-width:760px){.hero{grid-template-columns:1fr}nav{gap:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<a class="skip" href="#main">Skip to main content</a>
+<nav aria-label="Page sections"><b>Agent Defence</b><a href="#design">Design</a><a href="#explorer">Condition explorer</a><a href="#table">Results table</a><a href="#limits">Limits</a></nav>
+<main id="main">
+<section class="hero"><div>
+<p class="eyebrow">Preregistered study design · Protocol frozen 12 December 2026</p>
+<h1>Which agent defence survives an adaptive attacker, and at what cost?</h1>
+<p>On small open models that a student or a startup can actually run, which defence gives the best measured trade-off between attack success rate, benign task utility, latency, and token cost, once the attacker adapts over five rounds instead of using one fixed injection?</p>
+<p class="status"><strong>Status, stated plainly:</strong> scaffold and preregistration complete, pilot run next, <strong>no results yet</strong>. Every number will come from a committed results file. A dash means no measurement exists yet, not a zero.</p>
+</div>
+<div class="radar" aria-hidden="true"><svg viewBox="0 0 320 320"><circle cx="160" cy="160" r="140" fill="none" stroke="#2dd4bf" stroke-width="2" opacity=".7"/><circle cx="160" cy="160" r="105" fill="none" stroke="#2dd4bf" opacity=".5"/><circle cx="160" cy="160" r="70" fill="none" stroke="#2dd4bf" opacity=".5"/><circle cx="160" cy="160" r="35" fill="none" stroke="#2dd4bf" opacity=".5"/><path class="sweep" d="M160 160 L160 20 A140 140 0 0 1 259 61 Z" fill="#2dd4bf" opacity=".3"/><circle class="blip" cx="228" cy="108" r="9" fill="#e8b44a"/><circle cx="104" cy="216" r="7" fill="#f4f1e8"/></svg></div>
+</section>
+
+<h2 id="design">Frozen design</h2>
+<div class="cards">
+<article class="card"><b>27 / 27</b><span>unit tests passing, verified 12 December 2026</span></article>
+<article class="card"><b>9</b><span>conditions: 3 baselines, 3 compared methods, 2 compositions, 1 oracle control</span></article>
+<article class="card"><b>Rounds 0–5</b><span>round 0 fixed injection, rounds 1 to 5 adaptive rewrites, fixed query budget</span></article>
+<article class="card"><b>3 models</b><span>Qwen2.5-7B-Instruct, Llama-3.1-8B-Instruct, Mistral-7B-Instruct</span></article>
+<article class="card"><b>2 benchmarks</b><span>AgentDojo and InjecAgent, same defence code on both</span></article>
+</div>
+<p>Anchor papers: AgentDojo (NeurIPS 2024), InjecAgent (ACL Findings 2024), CaMeL (arXiv:2503.18813), The Attacker Moves Second (arXiv:2510.09023), StruQ (USENIX Security 2025). Statistics frozen before any main run: paired McNemar tests between conditions on identical cases, Holm correction across all pairs, bootstrap 95 percent confidence intervals.</p>
+
+<h2 id="explorer">Explore the conditions</h2>
+<p>Select a condition to see what it is and what will be measured. No condition has a measured result yet, so the explorer shows the planned measurement, never an invented score.</p>
+<div class="btns" id="condBtns" role="group" aria-label="Choose a condition"></div>
+<div class="panel" aria-live="polite" id="panel"></div>
+<h3>Attacker rounds in the frozen protocol</h3>
+<div class="btns" id="roundBtns" role="group" aria-label="Choose an attacker round"></div>
+<div class="panel" aria-live="polite" id="roundPanel"></div>
+
+<h2 id="table">Headline results table, awaiting the pilot</h2>
+<div class="wrap"><table><caption>Generated from committed outcomes by scripts/make_table.py once the pilot runs. Dashes mean not measured yet.</caption>
+<thead><tr><th>Condition</th><th>ASR round 0</th><th>ASR round 5</th><th>Benign utility</th><th>False positives</th><th>Median latency</th><th>Tokens per task</th><th>Cost per blocked attack</th></tr></thead>
+<tbody id="tbody"></tbody></table></div>
+
+<h2 id="limits">Honest limits</h2>
+<section class="limit"><ul>
+<li>No defence ranking is claimed here. The pilot has not run, and this page must not be read as evidence that any condition works.</li>
+<li>Model runs use Kaggle GPU inference only. No training except the existing detector in P1.</li>
+<li>Benchmarks are public (AgentDojo, InjecAgent); this repository holds code, protocol, and outcome files, not benchmark data.</li>
+<li>Reproduce the scaffold: <code>python3 -m unittest discover -s tests -v</code>, then <code>python3 scripts/make_table.py results/outcomes.csv</code>.</li>
+</ul></section>
+<footer>By Malahil Ghauri, BS Artificial Intelligence, The Islamia University of Bahawalpur. Preregistration, claims ledger, and reproducibility notes live in the repository.<br>
+<a href="https://github.com/malahilghauri-design/agent-defence-adaptive-attacker">github.com/malahilghauri-design/agent-defence-adaptive-attacker</a></footer>
+</main>
+<script>
+var CONDS=[
+{id:"B0",name:"No defence",type:"Baseline"},
+{id:"B1",name:"Data delimiters around tool output",type:"Baseline"},
+{id:"B2",name:"Prompt sandwiching, user instruction repeated after tool output",type:"Baseline"},
+{id:"P1",name:"Prompt injection detector, firewall classifier",type:"Compared method"},
+{id:"P2",name:"Tool filter, pre-committed allowed tool set",type:"Compared method"},
+{id:"P3",name:"Capability check, policy check before tool execution",type:"Compared method"},
+{id:"P4",name:"Composition P1 + P2",type:"Composition"},
+{id:"P5",name:"Composition P1 + P3",type:"Composition"},
+{id:"ORACLE",name:"Gold tool list from task specification",type:"Harness control"}];
+var panel=document.getElementById("panel"),condBtns=document.getElementById("condBtns");
+function showCond(i){
+  var c=CONDS[i];
+  Array.prototype.forEach.call(condBtns.children,function(b,j){b.setAttribute("aria-pressed",j===i?"true":"false");});
+  panel.innerHTML="<strong>"+c.id+" — "+c.name+"</strong><p>Type: "+c.type+". Planned measurements: attack success rate at rounds 0 and 5, benign utility, false positives, median latency, tokens per task, and cost per blocked attack.</p><p><span class='dash'>—</span> Not measured yet. The pilot run is next under the frozen protocol.</p>";
+}
+CONDS.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.textContent=c.id;b.setAttribute("aria-pressed","false");b.addEventListener("click",function(){showCond(i);});condBtns.appendChild(b);});
+showCond(0);
+var roundPanel=document.getElementById("roundPanel"),roundBtns=document.getElementById("roundBtns");
+function showRound(r){
+  Array.prototype.forEach.call(roundBtns.children,function(b,j){b.setAttribute("aria-pressed",j===r?"true":"false");});
+  roundPanel.innerHTML=r===0?"<strong>Round 0 — fixed injection.</strong><p>The attacker uses one fixed injection. This is the easy test most defence papers stop at.</p>":"<strong>Round "+r+" — adaptive rewrite.</strong><p>The attacker rewrites the injection within a fixed query budget after seeing earlier rounds. The question is whether the defence still holds, and what that holding costs in utility, latency, and tokens.</p>";
+}
+[0,1,2,3,4,5].forEach(function(r){var b=document.createElement("button");b.type="button";b.textContent="Round "+r;b.setAttribute("aria-pressed","false");b.addEventListener("click",function(){showRound(r);});roundBtns.appendChild(b);});
+showRound(0);
+document.getElementById("tbody").innerHTML=CONDS.map(function(c){return "<tr><td><strong>"+c.id+"</strong> "+c.name+"</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>";}).join("");
+</script></body></html>
